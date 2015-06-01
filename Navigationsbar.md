@@ -4,7 +4,7 @@ ist auf allen Seiten, die von der base.html erben, am oberen Rand des Browsers z
 ## Funktionen  
 
 ### Timeline
-### Post
+### [Post](https://github.com/patreu22/Twittex/wiki/Post)
 ### Messages
 ### Notifications
 ### Search
