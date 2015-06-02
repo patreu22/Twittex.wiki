@@ -1,0 +1,1 @@
+Bei Aufruf der URL wird man zur Landing Page weitergeleitet, auf der sich drei verschiedene Buttons befinden, [Sign In](https://github.com/patreu22/Twittex/wiki/Registrieren), [Log In](https://github.com/patreu22/Twittex/wiki/Einloggen) und Contact.
