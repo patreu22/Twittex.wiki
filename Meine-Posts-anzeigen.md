@@ -1,0 +1,1 @@
+Die selbst verfassten Posts werden auf der "Home" Seite mithilfe von Djangos ListView angezeigt.
