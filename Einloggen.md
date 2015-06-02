@@ -1,0 +1,1 @@
+Bei Klick auf den "Log In" Button füllt man ein Formular mit zwei Felder aus, dem persönlichen Usernamen und dem zugehörigen Passwort. Umgesetzt wird das Einloggen mithilfe des LoginView von Django, welches die Authentifizierung übernimmt.
