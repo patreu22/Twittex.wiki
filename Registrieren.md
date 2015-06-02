@@ -1,0 +1,1 @@
+Bei Klick auf den "Sign In" Button füllt man ein Formular mit drei Felder aus, (einmaligem) Usernamen, einem Passwort und einer Wiederholung des Passworts. Umgesetzt wird die Registrierung mithilfe des RegisterView von Django, welches auch sicherstellt das die Usernamen nur ein mal vergeben werden.
