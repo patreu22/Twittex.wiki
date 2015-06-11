@@ -1,0 +1,1 @@
+Mithilfe eines Formulars kann der Nutzer unter Angabe seines Namens, seiner E-Mail-Adresse, eines Betreffs und dem eigentlichen Inhalt eine E-Mail an das Entwicklerteam senden.
