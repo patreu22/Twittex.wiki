@@ -1,0 +1,1 @@
+Hierbei handelt es sich um ein DropDown-Menü das in der Navigationsbar enthalten ist. Es beinhaltet die wichtigen Punkte, falls man Hilfe bei der Nutzung von Twittex benötigt, nämlich ein [Impressum] (https://github.com/patreu22/Twittex/wiki/Impressum), ein [Kontaktformular] (https://github.com/patreu22/Twittex/wiki/Kontakt) und eine Seite mit den am häufigsten gestellten Fragen.
