@@ -7,7 +7,7 @@ ist auf allen Seiten, die von der base.html erben, am oberen Rand des Browsers z
 ### [Post](https://github.com/patreu22/Twittex/wiki/Post)
 ### [Messages] (https://github.com/patreu22/Twittex/wiki/Messages)
 ### Notifications
-### Search
+### [Search] (https://github.com/patreu22/Twittex/wiki/Suche)
 ### [Help] (https://github.com/patreu22/Twittex/wiki/Help)
 ### Logout
 
