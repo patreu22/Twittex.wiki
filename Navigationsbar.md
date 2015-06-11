@@ -3,11 +3,11 @@ ist auf allen Seiten, die von der base.html erben, am oberen Rand des Browsers z
 
 ## Funktionen  
 
-### Timeline
+### [Timeline] (https://github.com/patreu22/Twittex/wiki/Timeline)
 ### [Post](https://github.com/patreu22/Twittex/wiki/Post)
 ### [Messages] (https://github.com/patreu22/Twittex/wiki/Messages)
 ### Notifications
 ### [Search] (https://github.com/patreu22/Twittex/wiki/Suche)
 ### [Help] (https://github.com/patreu22/Twittex/wiki/Help)
-### Logout
+### [Logout] (https://github.com/patreu22/Twittex/wiki/Ausloggen)
 
