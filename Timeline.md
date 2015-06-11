@@ -1,0 +1,1 @@
+Bei der Timeline handelt es sich um eine Liste der selbst verfassten Posts, die mittels eines ListViews umgesetzt wurde.
