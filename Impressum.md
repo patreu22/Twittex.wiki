@@ -1,0 +1,1 @@
+Kurzes Impressum das alle Namen der Teammitglieder sowie eine Art "Auftraggeber" enthält.
