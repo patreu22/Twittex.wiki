@@ -1,0 +1,1 @@
+Wenn ein eingeloggter Nutzer seine Tätigkeit beenden will, kann in der Navigationsbar auf den "Logout"-Button klicken und wird mithilfe des Django LogOut-View abgemeldet woraufhin er wieder auf die Landing Page geleitet wird.
