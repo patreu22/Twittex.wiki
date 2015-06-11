@@ -1,0 +1,1 @@
+Profile können von beliebigen Usern aufgerufen werden. Ein Profil zeigt ein Profilbild, seine Beschreibung an und seine Posts. Man kann sein Profil bearbeiten indem man auf 'Edit Profil' drückt. Da kann man seine Beschreibung und sein Bild verändern.
