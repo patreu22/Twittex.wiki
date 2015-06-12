@@ -1,3 +1,3 @@
-Welcome to the Twittex wiki!
+Die Home-Seite zeigt den kompletten Twittex Stream an. 
 
-Our WebApp is built with Bootstrap and the Django Web Framework.
+Hier landen alle eigenen Posts sowie die Posts von den Leuten, denen man folgt.
