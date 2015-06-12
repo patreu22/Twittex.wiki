@@ -1,0 +1,1 @@
+Auf der Seite Notification kann man alle Posts sehen, wo man durch @Benutzername erwähnt wurde.
