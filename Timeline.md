@@ -1,1 +1,2 @@
-Bei der Timeline handelt es sich um eine Liste der selbst verfassten Posts, die mittels eines ListViews umgesetzt wurde.
+Bei der Timeline handelt es sich um eine Liste der (momentan noch) selbst verfassten Posts, die mittels eines ListViews umgesetzt wurde.
+Im nächsten Sprint sollen in der Timeline auch die Posts der Nutzer auftauchen, denen man folgt.
