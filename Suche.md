@@ -1,1 +1,1 @@
-Durch eine Eingabe in das Suchfeld in der Navigationsbar können Nutzer oder Posts aus der Datenbank gesucht werden. Implementiert wurde es durch eine selbst geschriebene Methode.
+Durch eine Eingabe in das Suchfeld in der Navigationsbar können Nutzer,Posts und Followlisten aus der Datenbank gesucht werden. Implementiert wurde es durch eine selbst geschriebene Methode.
