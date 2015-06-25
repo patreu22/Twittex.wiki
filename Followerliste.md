@@ -1,0 +1,1 @@
+Eine Liste von Nutzern. Man kann der Liste einen Titel angeben. Der Ersteller der Liste kann Nutzer hinzufügen und den Titel bearbeiten. Jeder beliebige Nutzer kann die Nutzerliste in mithilfe der Suchfunktion finden. Man kann zudem eine Followerliste followen. Dadurch followed man alle Nutzer in der Followerliste.
