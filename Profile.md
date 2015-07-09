@@ -1,2 +1,3 @@
 Profile können von beliebigen Usern aufgerufen werden. Ein Profil zeigt ein Profilbild, seine Beschreibung an und seine Posts. Man kann sein Profil bearbeiten indem man auf 'Edit Profil' drückt. Da kann man seine Beschreibung und sein Bild verändern.
 Zudem kann man ein Profil followen und somit in der Timeline das Newsfeed von diesen Personen bekommen. Followed man schon den aufgerufenen Profil, kann man den unfollowen durch das drücken von 'Unfollow'.
+Unter Profil Bearbeiten kann man sein Profil auf Privat stellen. Das heißt nur die Personen, die der User gefolgt hat, sehen vom User die Posts.
